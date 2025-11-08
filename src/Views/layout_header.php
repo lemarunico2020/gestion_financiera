@@ -111,7 +111,7 @@
                     <?php endif; ?>
                 </div>
                 <div class="top-bar-actions">
-                    <span class="date"><?php echo strftime('%d de %B, %Y'); ?></span>
+                    <span class="date"><?php echo date('d/m/Y'); ?></span>
                 </div>
             </header>
 

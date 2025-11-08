@@ -2,8 +2,8 @@
  * JavaScript principal para Sistema de Gestión Financiera
  */
 
-// Configurar locale para fechas en español
-setlocale('LC_TIME', 'es_ES.UTF-8', 'es_ES', 'es');
+// Configurar locale para fechas en español (esto es PHP, no JS)
+// En JavaScript usamos Intl
 
 // Formatear números como moneda
 function formatMoney(amount) {
